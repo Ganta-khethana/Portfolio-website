@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons (optional but nice) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <!-- Hamburger menu for mobile -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <<h1>Hi, I'm <span class="highlight">Ganta Khethana</span></h1>
+            <p class="typing-text">Computer Science Engineering Student | AI & ML Enthusiast</p>
+            <a href="#projects" class="btn">View My Work</a>
+            <div class="social-links">
+                <a href="https://github.com/Ganta-khethana"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/khethana-ganta-9a094b365/"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-img">
+                <!-- Replace with your photo -->
+                <img src="images/photo.jpeg" alt="My Photo" width="300">
+            </div>
+            <div class="about-text">
+                <h3>Who am I?</h3>
+                <p>
+                    Hello! I'm Ganta Khethana, a Computer Science Engineering student at KLH University, Hyderabad,
+                    with a CGPA of 9.04. I am passionate about Artificial Intelligence, Machine Learning,
+                    Data Science, and Software Development.
+                </p>
+                
+                <p>
+                    I enjoy building innovative solutions for real-world problems through AI, healthcare systems,
+                    and full-stack development projects. I actively participate in hackathons and continuously
+                    learn new technologies to improve my technical skills.
+                </p>
+                <a href="#contact" class="btn">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML & CSS</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+            
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/400x250" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Prcoess Scheduler Simulator</h3>
+<p>
+    Implemented CPU scheduling algorithms including FCFS, SJF, Round Robin, and Priority Scheduling
+    with Gantt chart visualization and performance metrics calculation (waiting time, turnaround time).
+    Built an interactive interface to simulate process execution and compare algorithm efficiency.
+</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://scheduler-project-two.vercel.app/" class="btn-small">Live Demo</a>
+                        <a href="https://github.com/Ganta-khethana/Scheduler-project" class="btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/400x250" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Fake News Detector</h3>
+<p>
+Developed a fake news detection system using Java and Object-Oriented Programming concepts
+to analyze and classify news content.
+</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://fake-news-detector-delta-pearl.vercel.app"
+   target="_blank"
+   class="btn-small">
+   Live Demo
+</a>
+                        <a href="https://github.com/Ganta-khethana/Fake-News-Detector" class="btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://via.placeholder.com/400x250" alt="Project 3">
+                </div>
+                <div class="project-info">
+                    <h3>Clinic Cloud - Healthcare Data Management System</h3>
+<p>
+    Developed a healthcare management system for organizing and maintaining patient records efficiently.
+            Implemented structured data handling and retrieval mechanisms to improve accessibility and usability.
+</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="clinic-cloud-sooty.vercel.app" class="btn-small">Live Demo</a>
+                        <a href="https://github.com/Ganta-khethana/Clinic-Cloud" class="btn-small">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>  
+    </section>
+    <!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <p>2420030461cser@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <p>+91 9177069452</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Hyderabad, India</p>
+            </div>
+        </div>
+        
+        <!-- Formspree Form - Replace YOUR_FORM_ID with your actual ID -->
+        <form class="contact-form" action="https://formspree.io/f/mwvdolaq" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 Ganta Khethana. All rights reserved.</p>
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <!-- Link to your JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
